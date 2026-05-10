@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hola👋
+Hola mi nombre es Jonathan Eduardo Escobar Vásquez
+Soy un estudiante de Segundo Año de Bachillerato en Desarrollo
+de Software y me interesa mucho entender cómo funcionan
+las aplicaciones relacionadas a la programación.
 
-<!--
-**jonathanesc10/jonathanesc10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+He estado trabajando y aprendiendo con las siguientes 
+herramientas:
+Lenguajes: HTML, CSS, JavaScript.
+Herramientas: Git, GitHub, Visual Studio Code.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Proyecto: jonathanesc10
+En ese proyecto breve hablo sobre mi persona 
+https://github.com/jonathanesc10
